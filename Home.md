@@ -1,11 +1,14 @@
 扱う技術
 
 - Rails 8 
+- Tailwind
 - Mysql
 - Docker
 - Graphql
 
 - Figma
+
+
 
 開発メモ
 
